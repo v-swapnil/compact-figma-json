@@ -1,0 +1,2114 @@
+{
+  "palette": {
+    "colors": {
+      "white": "#ffffff",
+      "c2": "#e9e9e9",
+      "c3": "#004b93",
+      "c4": "#79b2e1",
+      "c5": "#bdbdbd",
+      "c6": "#e5e5e5",
+      "c7": "#4f4b4b",
+      "c8": "#3a3838",
+      "c9": "#dedede",
+      "c10": "#fafafa",
+      "c11": "#1f5c96",
+      "c12": "#551400",
+      "c13": "#946a5e",
+      "c14": "#c8e0f3"
+    },
+    "fonts": {
+      "f1": {
+        "family": "Roboto",
+        "style": "Regular",
+        "size": 24
+      },
+      "f2": {
+        "family": "Roboto",
+        "style": "Regular",
+        "size": 64
+      },
+      "f3": {
+        "family": "Roboto",
+        "style": "Medium",
+        "size": 24
+      }
+    }
+  },
+  "frames": [
+    {
+      "type": "frame",
+      "name": "BUTTONS",
+      "x": -78,
+      "y": -2129,
+      "w": 2206,
+      "h": 2069,
+      "fill": "white",
+      "children": [
+        {
+          "_layout": "grid",
+          "_cols": 13,
+          "_rows": 21,
+          "items": [
+            {
+              "type": "rect",
+              "x": 32,
+              "y": -1106,
+              "w": 477,
+              "h": 214,
+              "fill": "c2"
+            },
+            {
+              "type": "rect",
+              "x": 32,
+              "y": -866,
+              "w": 477,
+              "h": 214,
+              "fill": "c3"
+            },
+            {
+              "type": "group",
+              "name": "Icon",
+              "x": 1161,
+              "y": -1831,
+              "w": 203,
+              "h": 586,
+              "children": [
+                {
+                  "_repeat": 5,
+                  "_positions": [
+                    [
+                      1164,
+                      -1785
+                    ],
+                    [
+                      1161,
+                      -1465
+                    ],
+                    [
+                      1164,
+                      -1545
+                    ],
+                    [
+                      1164,
+                      -1625
+                    ],
+                    [
+                      1164,
+                      -1705
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3"
+                },
+                {
+                  "type": "icon",
+                  "x": 1161,
+                  "y": -1385,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3"
+                },
+                {
+                  "type": "icon",
+                  "x": 1161,
+                  "y": -1305,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3"
+                },
+                {
+                  "type": "icon",
+                  "x": 1163,
+                  "y": -1303,
+                  "w": 53,
+                  "h": 56,
+                  "fill": "white"
+                },
+                {
+                  "_repeat": 7,
+                  "_positions": [
+                    [
+                      1236,
+                      -1764
+                    ],
+                    [
+                      1236,
+                      -1684
+                    ],
+                    [
+                      1236,
+                      -1604
+                    ],
+                    [
+                      1236,
+                      -1524
+                    ],
+                    [
+                      1236,
+                      -1444
+                    ],
+                    [
+                      1236,
+                      -1364
+                    ],
+                    [
+                      1236,
+                      -1284
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "white",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "_repeat": 6,
+                  "_positions": [
+                    [
+                      1201,
+                      -1763
+                    ],
+                    [
+                      1201,
+                      -1683
+                    ],
+                    [
+                      1201,
+                      -1603
+                    ],
+                    [
+                      1201,
+                      -1523
+                    ],
+                    [
+                      1201,
+                      -1443
+                    ],
+                    [
+                      1201,
+                      -1363
+                    ]
+                  ],
+                  "type": "icon",
+                  "w": 20,
+                  "h": 16,
+                  "fill": "white"
+                },
+                {
+                  "type": "icon",
+                  "x": 1180,
+                  "y": -1282,
+                  "w": 20,
+                  "h": 16,
+                  "fill": "c3"
+                },
+                {
+                  "type": "text",
+                  "name": "ICON",
+                  "x": 1166,
+                  "y": -1826,
+                  "w": 52,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": "ICON",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Secondary:hover",
+              "x": 1741,
+              "y": -841,
+              "w": 203,
+              "h": 510,
+              "children": [
+                {
+                  "_repeat": 5,
+                  "_positions": [
+                    [
+                      1744,
+                      -791
+                    ],
+                    [
+                      1741,
+                      -471
+                    ],
+                    [
+                      1744,
+                      -551
+                    ],
+                    [
+                      1744,
+                      -631
+                    ],
+                    [
+                      1744,
+                      -711
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c4",
+                  "stroke": "c3"
+                },
+                {
+                  "type": "icon",
+                  "x": 1741,
+                  "y": -391,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c4",
+                  "stroke": "c3"
+                },
+                {
+                  "_repeat": 6,
+                  "_positions": [
+                    [
+                      1799,
+                      -770
+                    ],
+                    [
+                      1799,
+                      -690
+                    ],
+                    [
+                      1799,
+                      -610
+                    ],
+                    [
+                      1799,
+                      -530
+                    ],
+                    [
+                      1799,
+                      -450
+                    ],
+                    [
+                      1799,
+                      -370
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "white",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": ":HOVER",
+                  "x": 1746,
+                  "y": -836,
+                  "w": 81,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": ":HOVER",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Secondary",
+              "x": 1512,
+              "y": -841,
+              "w": 432,
+              "h": 606,
+              "children": [
+                {
+                  "_repeat": 7,
+                  "_positions": [
+                    [
+                      1515,
+                      -791
+                    ],
+                    [
+                      1512,
+                      -471
+                    ],
+                    [
+                      1515,
+                      -551
+                    ],
+                    [
+                      1515,
+                      -631
+                    ],
+                    [
+                      1515,
+                      -711
+                    ],
+                    [
+                      1512,
+                      -295
+                    ],
+                    [
+                      1744,
+                      -295
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "stroke": "c3"
+                },
+                {
+                  "type": "icon",
+                  "x": 1512,
+                  "y": -391,
+                  "w": 200,
+                  "h": 60,
+                  "stroke": "c3"
+                },
+                {
+                  "_repeat": 8,
+                  "_positions": [
+                    [
+                      1567,
+                      -370
+                    ],
+                    [
+                      1570,
+                      -450
+                    ],
+                    [
+                      1570,
+                      -530
+                    ],
+                    [
+                      1570,
+                      -610
+                    ],
+                    [
+                      1570,
+                      -690
+                    ],
+                    [
+                      1570,
+                      -274
+                    ],
+                    [
+                      1799,
+                      -274
+                    ],
+                    [
+                      1570,
+                      -770
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "c3",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "SECONDARY",
+                  "x": 1516,
+                  "y": -836,
+                  "w": 136,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": "SECONDARY",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Primary notat",
+              "x": 531,
+              "y": -1841,
+              "w": 1298,
+              "h": 508,
+              "children": [
+                {
+                  "type": "text",
+                  "name": "15px between icon and text. Centered.",
+                  "x": 1423,
+                  "y": -1765,
+                  "w": 403,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "15px between icon and text. Centered.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "0px radius.",
+                  "x": 538,
+                  "y": -1761,
+                  "w": 113,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "0px radius.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "20px radius.",
+                  "x": 538,
+                  "y": -1683,
+                  "w": 127,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "20px radius.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "30px radius.",
+                  "x": 538,
+                  "y": -1597,
+                  "w": 127,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "30px radius.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "20px 0px 20px 0px radius.",
+                  "x": 532,
+                  "y": -1523,
+                  "w": 274,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "20px 0px 20px 0px radius.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "20px 20px 0px 0px radius.",
+                  "x": 532,
+                  "y": -1437,
+                  "w": 274,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "20px 20px 0px 0px radius.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "Skew top-left and bottom-right by 15px.",
+                  "x": 532,
+                  "y": -1357,
+                  "w": 416,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "Skew top-left and bottom-right by 15px.",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "Minimum 20px padding.",
+                  "x": 533,
+                  "y": -1837,
+                  "w": 254,
+                  "h": 23,
+                  "fill": "#000000",
+                  "text": "Minimum 20px padding.",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Primary:hover",
+              "x": 290,
+              "y": -1817,
+              "w": 515,
+              "h": 1216,
+              "children": [
+                {
+                  "_repeat": 5,
+                  "_positions": [
+                    [
+                      293,
+                      -1775
+                    ],
+                    [
+                      290,
+                      -1455
+                    ],
+                    [
+                      293,
+                      -1535
+                    ],
+                    [
+                      293,
+                      -1615
+                    ],
+                    [
+                      293,
+                      -1695
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c4"
+                },
+                {
+                  "type": "icon",
+                  "x": 290,
+                  "y": -1375,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c4"
+                },
+                {
+                  "_repeat": 6,
+                  "_positions": [
+                    [
+                      348,
+                      -1754
+                    ],
+                    [
+                      348,
+                      -1674
+                    ],
+                    [
+                      348,
+                      -1594
+                    ],
+                    [
+                      348,
+                      -1514
+                    ],
+                    [
+                      348,
+                      -1434
+                    ],
+                    [
+                      348,
+                      -1354
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "white",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": ":HOVER",
+                  "x": 292,
+                  "y": -1812,
+                  "w": 81,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": ":HOVER",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": ":HOVER",
+                  "x": 724,
+                  "y": -624,
+                  "w": 81,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": ":HOVER",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "PRIMARY",
+                  "x": 487,
+                  "y": -624,
+                  "w": 100,
+                  "h": 17,
+                  "fill": "#000000",
+                  "text": "PRIMARY",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "onClick:",
+                  "x": 334,
+                  "y": -1135,
+                  "w": 82,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": "onClick:",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "name": "Primary",
+              "x": 32,
+              "y": -1823,
+              "w": 1329,
+              "h": 1584,
+              "children": [
+                {
+                  "_repeat": 3,
+                  "_positions": [
+                    [
+                      32,
+                      -593
+                    ],
+                    [
+                      33,
+                      -401
+                    ],
+                    [
+                      33,
+                      -305
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "stroke": "#000000"
+                },
+                {
+                  "type": "rect",
+                  "x": 32,
+                  "y": -497,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3",
+                  "stroke": "#000000"
+                },
+                {
+                  "_repeat": 7,
+                  "_positions": [
+                    [
+                      57,
+                      -1775
+                    ],
+                    [
+                      38,
+                      -587
+                    ],
+                    [
+                      54,
+                      -1455
+                    ],
+                    [
+                      57,
+                      -1535
+                    ],
+                    [
+                      57,
+                      -1615
+                    ],
+                    [
+                      57,
+                      -1695
+                    ],
+                    [
+                      722,
+                      -587
+                    ]
+                  ],
+                  "type": "rect",
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3"
+                },
+                {
+                  "type": "rect",
+                  "x": 39,
+                  "y": -299,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c4"
+                },
+                {
+                  "type": "rect",
+                  "x": 38,
+                  "y": -491,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "white",
+                  "stroke": "#000000"
+                },
+                {
+                  "type": "rect",
+                  "x": 39,
+                  "y": -395,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "white",
+                  "stroke": "#000000"
+                },
+                {
+                  "type": "rect",
+                  "x": 1161,
+                  "y": -803,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c5"
+                },
+                {
+                  "type": "rect",
+                  "x": 1161,
+                  "y": -721,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c6"
+                },
+                {
+                  "type": "icon",
+                  "x": 54,
+                  "y": -1375,
+                  "w": 200,
+                  "h": 60,
+                  "fill": "c3"
+                },
+                {
+                  "type": "rect",
+                  "x": 477,
+                  "y": -592,
+                  "w": 216,
+                  "h": 76,
+                  "fill": {
+                    "type": "gradient",
+                    "opacity": 1
+                  },
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "visible": true,
+                      "color": {
+                        "r": 121,
+                        "g": 178,
+                        "b": 225,
+                        "a": 1
+                      },
+                      "offset": {
+                        "x": 0,
+                        "y": 3
+                      },
+                      "radius": 8,
+                      "spread": 0
+                    }
+                  ]
+                },
+                {
+                  "_repeat": 9,
+                  "_positions": [
+                    [
+                      112,
+                      -1754
+                    ],
+                    [
+                      93,
+                      -566
+                    ],
+                    [
+                      112,
+                      -1674
+                    ],
+                    [
+                      540,
+                      -566
+                    ],
+                    [
+                      777,
+                      -566
+                    ],
+                    [
+                      112,
+                      -1594
+                    ],
+                    [
+                      112,
+                      -1514
+                    ],
+                    [
+                      112,
+                      -1434
+                    ],
+                    [
+                      112,
+                      -1354
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "white",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "_repeat": 3,
+                  "_positions": [
+                    [
+                      94,
+                      -278
+                    ],
+                    [
+                      93,
+                      -470
+                    ],
+                    [
+                      94,
+                      -374
+                    ]
+                  ],
+                  "type": "text",
+                  "name": "BUTTON",
+                  "w": 89,
+                  "h": 18,
+                  "fill": "#000000",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "BUTTON",
+                  "x": 1216,
+                  "y": -782,
+                  "w": 89,
+                  "h": 18,
+                  "fill": "c7",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "BUTTON",
+                  "x": 1216,
+                  "y": -700,
+                  "w": 89,
+                  "h": 18,
+                  "fill": "c5",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "BUTTON",
+                  "x": 345,
+                  "y": -1056,
+                  "w": 89,
+                  "h": 18,
+                  "fill": "c8",
+                  "text": "BUTTON",
+                  "font": "f1"
+                },
+                {
+                  "type": "text",
+                  "name": "PRIMARY",
+                  "x": 59,
+                  "y": -1818,
+                  "w": 100,
+                  "h": 17,
+                  "fill": "#000000",
+                  "text": "PRIMARY",
+                  "font": "f1"
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 21,
+              "y": -1019,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c9",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 215,
+                    "g": 202,
+                    "b": 202,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 195,
+                    "g": 195,
+                    "b": 195,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 255,
+                    "g": 255,
+                    "b": 255,
+                    "a": 0.3700000047683716
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 221,
+                    "g": 208,
+                    "b": 208,
+                    "a": 0.7699999809265137
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 40.90909194946289,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 255,
+                    "g": 255,
+                    "b": 255,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 205,
+                    "g": 205,
+                    "b": 205,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 24,
+              "y": -1110,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c9",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 215,
+                    "g": 202,
+                    "b": 202,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 195,
+                    "g": 195,
+                    "b": 195,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 255,
+                    "g": 255,
+                    "b": 255,
+                    "a": 0.3700000047683716
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 221,
+                    "g": 208,
+                    "b": 208,
+                    "a": 0.7699999809265137
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 40.90909194946289,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 255,
+                    "g": 255,
+                    "b": 255,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 205,
+                    "g": 205,
+                    "b": 205,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 24,
+              "y": -870,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c3",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 215,
+                    "g": 202,
+                    "b": 202,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 0,
+                    "g": 75,
+                    "b": 147,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 35,
+                    "g": 105,
+                    "b": 172,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 221,
+                    "g": 208,
+                    "b": 208,
+                    "a": 0.7699999809265137
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 40.90909194946289,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 80,
+                    "g": 136,
+                    "b": 189,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 0,
+                    "g": 75,
+                    "b": 147,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 24,
+              "y": -777,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c3",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 215,
+                    "g": 202,
+                    "b": 202,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 0,
+                    "g": 75,
+                    "b": 147,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 35,
+                    "g": 105,
+                    "b": 172,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 221,
+                    "g": 208,
+                    "b": 208,
+                    "a": 0.7699999809265137
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 40.90909194946289,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 80,
+                    "g": 136,
+                    "b": 189,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 0,
+                    "g": 75,
+                    "b": 147,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 257,
+              "y": -777,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c3",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 16,
+                    "g": 93,
+                    "b": 167,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 11,
+                    "g": 78,
+                    "b": 141,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 15,
+                    "g": 97,
+                    "b": 175,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 20,
+                    "g": 78,
+                    "b": 134,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 20,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 80,
+                    "g": 136,
+                    "b": 189,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 30,
+                    "g": 104,
+                    "b": 174,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "rect",
+              "x": 257,
+              "y": -870,
+              "w": 253,
+              "h": 118,
+              "fills": [
+                "c3",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": {
+                "type": "GRADIENT_LINEAR",
+                "opacity": 1
+              },
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 16,
+                    "g": 93,
+                    "b": 167,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 11,
+                    "g": 78,
+                    "b": 141,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 4.090909004211426,
+                    "y": 8.181818008422852
+                  },
+                  "radius": 16.363636016845703,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 15,
+                    "g": 97,
+                    "b": 175,
+                    "a": 0.6000000238418579
+                  },
+                  "offset": {
+                    "x": -8.181818008422852,
+                    "y": -8.181818008422852
+                  },
+                  "radius": 24.545454025268555,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 20,
+                    "g": 78,
+                    "b": 134,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 3.2727272510528564,
+                    "y": 3.2727272510528564
+                  },
+                  "radius": 20,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": false,
+                  "color": {
+                    "r": 80,
+                    "g": 136,
+                    "b": 189,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 0.8181818127632141,
+                    "y": 0.8181818127632141
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                },
+                {
+                  "type": "INNER_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 30,
+                    "g": 104,
+                    "b": 174,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -0.8181818127632141,
+                    "y": -0.8181818127632141
+                  },
+                  "radius": 0.8181818127632141,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "_repeat": 3,
+              "_positions": [
+                [
+                  106,
+                  -969
+                ],
+                [
+                  109,
+                  -1060
+                ],
+                [
+                  342,
+                  -1059
+                ]
+              ],
+              "type": "text",
+              "name": "BUTTON",
+              "w": 97,
+              "h": 27,
+              "fills": [
+                "c8",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": "white",
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 194,
+                    "g": 194,
+                    "b": 194,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 1.6363636255264282,
+                    "y": 2.454545497894287
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 255,
+                    "g": 255,
+                    "b": 255,
+                    "a": 0.5699999928474426
+                  },
+                  "offset": {
+                    "x": -1.6363636255264282,
+                    "y": -1.6363636255264282
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                }
+              ],
+              "text": "BUTTON",
+              "font": "f1"
+            },
+            {
+              "_repeat": 4,
+              "_positions": [
+                [
+                  108,
+                  -820
+                ],
+                [
+                  346,
+                  -820
+                ],
+                [
+                  108,
+                  -725
+                ],
+                [
+                  341,
+                  -725
+                ]
+              ],
+              "type": "text",
+              "name": "BUTTON",
+              "w": 98,
+              "h": 28,
+              "fills": [
+                "c10",
+                {
+                  "type": "gradient",
+                  "opacity": 1
+                }
+              ],
+              "stroke": "c11",
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 17,
+                    "g": 80,
+                    "b": 141,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": 1.6363636255264282,
+                    "y": 2.454545497894287
+                  },
+                  "radius": 3.2727272510528564,
+                  "spread": 0
+                },
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 17,
+                    "g": 85,
+                    "b": 150,
+                    "a": 1
+                  },
+                  "offset": {
+                    "x": -1.6363636255264282,
+                    "y": -1.6363636255264282
+                  },
+                  "radius": 1.6363636255264282,
+                  "spread": 0
+                }
+              ],
+              "text": "BUTTON",
+              "font": "f1"
+            },
+            {
+              "type": "instance",
+              "name": "icon / outlined / other / location / home",
+              "fill": "white",
+              "children": [
+                {
+                  "type": "bool",
+                  "name": "Union",
+                  "fills": [
+                    "c12",
+                    {
+                      "type": "gradient",
+                      "opacity": 1
+                    }
+                  ],
+                  "stroke": "white",
+                  "effects": [
+                    {
+                      "type": "DROP_SHADOW",
+                      "visible": true,
+                      "color": {
+                        "r": 212,
+                        "g": 195,
+                        "b": 195,
+                        "a": 1
+                      },
+                      "offset": {
+                        "x": 1.6363636255264282,
+                        "y": 2.454545497894287
+                      },
+                      "radius": 3.2727272510528564,
+                      "spread": 0
+                    },
+                    {
+                      "type": "DROP_SHADOW",
+                      "visible": true,
+                      "color": {
+                        "r": 255,
+                        "g": 255,
+                        "b": 255,
+                        "a": 0.5699999928474426
+                      },
+                      "offset": {
+                        "x": -1.6363636255264282,
+                        "y": -1.6363636255264282
+                      },
+                      "radius": 1.6363636255264282,
+                      "spread": 0
+                    }
+                  ],
+                  "children": [
+                    {
+                      "type": "icon",
+                      "stroke": "c13",
+                      "effects": [
+                        {
+                          "type": "DROP_SHADOW",
+                          "visible": true,
+                          "color": {
+                            "r": 212,
+                            "g": 195,
+                            "b": 195,
+                            "a": 1
+                          },
+                          "offset": {
+                            "x": 0.8181818127632141,
+                            "y": 0.8181818127632141
+                          },
+                          "radius": 1.6363636255264282,
+                          "spread": 0
+                        },
+                        {
+                          "type": "DROP_SHADOW",
+                          "visible": true,
+                          "color": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 0.5699999928474426
+                          },
+                          "offset": {
+                            "x": -0.8181818127632141,
+                            "y": -0.8181818127632141
+                          },
+                          "radius": 1.6363636255264282,
+                          "spread": 0
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon",
+                      "stroke": "c13",
+                      "effects": [
+                        {
+                          "type": "DROP_SHADOW",
+                          "visible": true,
+                          "color": {
+                            "r": 212,
+                            "g": 195,
+                            "b": 195,
+                            "a": 1
+                          },
+                          "offset": {
+                            "x": 0.8181818127632141,
+                            "y": 0.8181818127632141
+                          },
+                          "radius": 1.6363636255264282,
+                          "spread": 0
+                        },
+                        {
+                          "type": "DROP_SHADOW",
+                          "visible": true,
+                          "color": {
+                            "r": 255,
+                            "g": 255,
+                            "b": 255,
+                            "a": 0.5699999928474426
+                          },
+                          "offset": {
+                            "x": -0.8181818127632141,
+                            "y": -0.8181818127632141
+                          },
+                          "radius": 1.6363636255264282,
+                          "spread": 0
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "name": "Buttons",
+              "x": 4,
+              "y": -2028,
+              "w": 213,
+              "h": 46,
+              "fill": "#000000",
+              "text": "Buttons",
+              "font": "f2"
+            },
+            {
+              "type": "text",
+              "name": "#1",
+              "x": -13,
+              "y": -1754,
+              "w": 22,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#1",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#2",
+              "x": -13,
+              "y": -1672,
+              "w": 26,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#2",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#3",
+              "x": -13,
+              "y": -1594,
+              "w": 25,
+              "h": 18,
+              "fill": "#000000",
+              "text": "#3",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#4",
+              "x": -13,
+              "y": -1506,
+              "w": 26,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#4",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#5",
+              "x": -13,
+              "y": -1434,
+              "w": 26,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#5",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#6",
+              "x": -13,
+              "y": -1354,
+              "w": 26,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#6",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#8",
+              "x": -13,
+              "y": -1056,
+              "w": 26,
+              "h": 18,
+              "fill": "#000000",
+              "text": "#8",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#9",
+              "x": -12,
+              "y": -588,
+              "w": 25,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#9",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#12",
+              "x": -25,
+              "y": -300,
+              "w": 39,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#12",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#13",
+              "x": 427,
+              "y": -582,
+              "w": 39,
+              "h": 18,
+              "fill": "#000000",
+              "text": "#13",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#10",
+              "x": -25,
+              "y": -494,
+              "w": 39,
+              "h": 18,
+              "fill": "#000000",
+              "text": "#10",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#11",
+              "x": -24,
+              "y": -398,
+              "w": 35,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#11",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "#7",
+              "x": -13,
+              "y": -1236,
+              "w": 26,
+              "h": 17,
+              "fill": "#000000",
+              "text": "#7",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "Neumorphic design",
+              "x": 533,
+              "y": -1072,
+              "w": 205,
+              "h": 23,
+              "fill": "#000000",
+              "text": "Neumorphic design",
+              "font": "f1"
+            },
+            {
+              "type": "text",
+              "name": "DISABLED",
+              "x": 1163,
+              "y": -836,
+              "w": 106,
+              "h": 18,
+              "fill": "#000000",
+              "text": "DISABLED",
+              "font": "f1"
+            },
+            {
+              "type": "icon",
+              "x": 50,
+              "y": -1267,
+              "w": 208,
+              "h": 88,
+              "fill": "c14",
+              "opacity": 0.7,
+              "effects": [
+                {
+                  "type": "DROP_SHADOW",
+                  "visible": true,
+                  "color": {
+                    "r": 178,
+                    "g": 178,
+                    "b": 178,
+                    "a": 0.25
+                  },
+                  "offset": {
+                    "x": 0,
+                    "y": 4
+                  },
+                  "radius": 4,
+                  "spread": 0
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "name": "BUTTON",
+              "x": 104,
+              "y": -1236,
+              "w": 99,
+              "h": 18,
+              "fill": "#000000",
+              "text": "BUTTON",
+              "font": "f3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "originalNodes": 155,
+    "compressedNodes": 87,
+    "originalBytes": 66047,
+    "compressedBytes": 18622,
+    "compressionRatio": "72%",
+    "estimatedTokens": 4656
+  }
+}

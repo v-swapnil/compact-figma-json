@@ -1,0 +1,30 @@
+{
+  "name": "compact-figma-json",
+  "version": "1.0.0",
+  "description": "Converts verbose Figma design JSON exports into a compact, structured format optimized for LLM context windows while preserving all information needed to rebuild the UI in code.",
+  "main": "dist/compact-figma-json.js",
+  "bin": {
+    "compact-figma-json": "dist/compact-figma-json.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/compact-figma-json.js",
+    "dev": "ts-node src/compact-figma-json.ts"
+  },
+  "keywords": [
+    "figma",
+    "json",
+    "compact",
+    "llm",
+    "design",
+    "converter"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.0"
+  }
+}
